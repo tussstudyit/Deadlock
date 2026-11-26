@@ -1,0 +1,23 @@
+# Kich ban 3 (matrix_complex_multi.txt): He thong 6 tien trinh, 4 loai tai nguyen
+# P0 khong giu tai nguyen nao (Allocation=0, Request=0), P1 hoan thanh buoc 1,
+# {P2, P3, P4, P5} bi Deadlock cheo can thu hoi Victim
+6 4
+
+# Vector Available (R0 R1 R2 R3)
+1 0 1 0
+
+# Ma tran Allocation (6 x 4)
+0 0 0 0
+1 0 1 0
+2 1 0 1
+0 2 2 0
+1 1 0 2
+0 1 2 1
+
+# Ma tran Request (6 x 4)
+0 0 0 0
+0 0 1 0
+1 2 2 0
+2 0 1 2
+0 2 3 0
+3 1 0 2

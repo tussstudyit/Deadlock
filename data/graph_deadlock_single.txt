@@ -1,0 +1,13 @@
+# Kich ban 5 (graph_deadlock_single.txt): Do thi RAG/WFG co 1 chu trinh Deadlock
+# Chu trinh: P1 -> R2 (do P2 giu) -> P2 -> R3 (do P3 giu) -> P3 -> R1 (do P1 giu) -> P1
+4 4
+
+ALLOC 0 0
+ALLOC 1 1
+ALLOC 2 2
+ALLOC 3 3
+
+REQ 0 1
+REQ 1 2
+REQ 2 3
+REQ 3 1

@@ -1,0 +1,15 @@
+# Kich ban 4 (graph_safe.txt): Do thi RAG/WFG KHONG co chu trinh (DAG)
+# Kiem chung Cross-Edge: Ca P0 va P3 deu cho P1, P1 cho P2 va P4 nhung KHONG tao vong tron
+5 5
+
+# Cac canh cap phat (ALLOC R_j P_k: R_j dang do P_k giu)
+ALLOC 0 1
+ALLOC 1 2
+ALLOC 2 4
+ALLOC 3 1
+
+# Cac canh yeu cau (REQ P_i R_j: P_i dang cho R_j)
+REQ 0 0
+REQ 3 3
+REQ 1 1
+REQ 1 2

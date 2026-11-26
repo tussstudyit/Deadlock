@@ -1,0 +1,20 @@
+# Kich ban 2 (matrix_deadlock.txt): He thong Da ca the bi DEADLOCK
+# P2 yeu cau them 1 don vi R2 -> P0 hoan thanh nhung {P1, P2, P3, P4} bi Deadlock
+5 3
+
+# Vector Available (R0 R1 R2)
+0 0 0
+
+# Ma tran Allocation (5 x 3)
+0 1 0
+2 0 0
+3 0 3
+2 1 1
+0 0 2
+
+# Ma tran Request (5 x 3)
+0 0 0
+2 0 2
+0 0 1
+1 0 0
+0 0 2

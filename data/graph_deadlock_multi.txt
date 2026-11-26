@@ -1,0 +1,18 @@
+# Kich ban 6 (graph_deadlock_multi.txt): Do thi 6 tien trinh, 6 tai nguyen co 2 chu trinh doc lap
+# Chu trinh 1: P0 -> R1 -> P1 -> R2 -> P2 -> R0 -> P0
+# Chu trinh 2: P3 -> R4 -> P4 -> R5 -> P5 -> R3 -> P3
+6 6
+
+ALLOC 0 0
+ALLOC 1 1
+ALLOC 2 2
+ALLOC 3 3
+ALLOC 4 4
+ALLOC 5 5
+
+REQ 0 1
+REQ 1 2
+REQ 2 0
+REQ 3 4
+REQ 4 5
+REQ 5 3

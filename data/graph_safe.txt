@@ -1,0 +1,18 @@
+# Kich ban 4: Do thi RAG/WFG AN TOAN co Cross-Edge (Graph Safe DAG)
+# So tien trinh: 5 (P0..P4), So tai nguyen don ca the: 5 (R0..R4)
+# WFG: P0 -> P1, P3 -> P1 (Cross-Edge), P1 -> P2, P1 -> P4
+# Ket qua ky vong: AN TOAN (khong co chu trinh), kiem chung DFS 3 mau khong bao gia
+5 5
+
+# Canh cap phat (R_j -> P_k)
+ALLOC 0 0
+ALLOC 1 1
+ALLOC 2 2
+ALLOC 3 3
+ALLOC 4 4
+
+# Canh yeu cau (P_i -> R_j)
+REQ 0 1
+REQ 3 1
+REQ 1 2
+REQ 1 4

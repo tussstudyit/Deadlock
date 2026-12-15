@@ -1,0 +1,26 @@
+# Kich ban 3: He thong da ca the PHUC TAP (Matrix Complex Multi-Round Recovery)
+# So tien trinh: 6 (P0..P5), So loai tai nguyen: 4 (R0..R3)
+# Available = [1, 0, 1, 0]
+# P0: Allocation = 0 0 0 0, Request = 0 0 0 0 (kiem thu bien tien trinh rong)
+# P1: Hoan thanh o buoc 1 (Alloc: 1 0 1 0, Req: 0 0 1 0) -> Work = [2, 0, 2, 0]
+# Ket qua ky vong: {P2, P3, P4, P5} bi Deadlock, can 2 vong Recovery (Victim P2, P3)
+6 4
+
+# Available
+1 0 1 0
+
+# Allocation (P0..P5)
+0 0 0 0
+1 0 1 0
+0 1 0 0
+0 0 0 1
+0 1 0 1
+1 1 1 0
+
+# Request (P0..P5)
+0 0 0 0
+0 0 1 0
+0 0 0 2
+0 2 0 0
+0 1 0 1
+0 2 0 1

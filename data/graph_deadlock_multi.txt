@@ -1,0 +1,23 @@
+# Kich ban 6: Do thi RAG/WFG DEADLOCK da chu trinh (Graph Deadlock Multi-Cycle)
+# So tien trinh: 6 (P0..P5), So tai nguyen don ca the: 6 (R0..R5)
+# WFG: Chua dong thoi 2 chu trinh doc lap:
+#   - Chu trinh 1: P0 -> P1 -> P2 -> P0
+#   - Chu trinh 2: P3 -> P4 -> P5 -> P3
+# Ket qua ky vong: Phat hien dong thoi 2 chu trinh Deadlock doc lap
+6 6
+
+# Canh cap phat (R_j -> P_k)
+ALLOC 0 0
+ALLOC 1 1
+ALLOC 2 2
+ALLOC 3 3
+ALLOC 4 4
+ALLOC 5 5
+
+# Canh yeu cau (P_i -> R_j)
+REQ 0 1
+REQ 1 2
+REQ 2 0
+REQ 3 4
+REQ 4 5
+REQ 5 3

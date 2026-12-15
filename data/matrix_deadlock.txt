@@ -1,0 +1,23 @@
+# Kich ban 2: He thong da ca the DEADLOCK (Matrix Deadlock)
+# So tien trinh: 5 (P0..P4), So loai tai nguyen: 3 (R0..R2)
+# Giong matrix_safe.txt nhung sua Request cua P2 thanh [0, 0, 1]
+# Ket qua ky vong: Phat hien 4 tien trinh {P1, P2, P3, P4} bi Deadlock
+# Recovery: Huy Victim P1 sau 1 vong thu hoi va khoi phuc thanh cong
+5 3
+
+# Available
+0 0 0
+
+# Allocation (P0..P4)
+0 1 0
+2 0 0
+3 0 3
+2 1 1
+0 0 2
+
+# Request (P0..P4)
+0 0 0
+2 0 2
+0 0 1
+1 0 0
+0 0 2

@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+deadlock_detector
+*.exe
+*.out
+*.o
+src/*.o
+
+# Temporary files
+*~
+.DS_Store
